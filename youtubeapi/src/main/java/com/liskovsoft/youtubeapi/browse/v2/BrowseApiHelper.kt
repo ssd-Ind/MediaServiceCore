@@ -49,7 +49,7 @@ internal object BrowseApiHelper {
     private const val MY_LIBRARY2 = "\"browseId\":\"FElibrary\""
     private const val MY_WATCH_LATER = "\"browseId\":\"FEmy_youtube\",\"params\":\"cAc%3D\""
     private const val MY_HISTORY = "\"browseId\":\"FEhistory\""
-    private const val GAMING = "\"browseId\":\"FEtopics_gaming\""
+    private const val GAMING = "\"browseId\":\"UCOpNcN46UbXVtpKMrmU4Abg\""
     private const val NEWS = "\"browseId\":\"FEtopics_news\""
     private const val REEL = "\"disablePlayerResponse\":true,\"inputType\":\"REEL_WATCH_INPUT_TYPE_SEEDLESS\",\"params\":\"CA8%3D\""
     private const val REEL_DETAILS = "\"disablePlayerResponse\":true,\"params\":\"%s\",\"playerRequest\":{\"videoId\":\"%s\"}"
